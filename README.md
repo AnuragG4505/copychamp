@@ -4,8 +4,8 @@
 A small CRUD API for managing campaigns (a name plus a due date),
 built with FastAPI, SQLModel and SQLite.
 
-**Why I built it:** [your words: what were you learning or practicing?]
-
+**Why I built it:** 
+I build this CRUD app for learning how to use fastapi. 
 ## Setup
 ```
 python -m venv .venv
